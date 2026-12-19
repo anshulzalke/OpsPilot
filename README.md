@@ -218,3 +218,6 @@ docker compose up --build -d
 - SSO / OAuth2 / SAML enterprise identity provider integration.
 - Exportable CSV / PDF SLA compliance reports.
 - Knowledge base & AI-assisted ticket triage suggestions.
+![Screenshot 1](docs/screenshots/sc1.png)
+![Screenshot 2](docs/screenshots/sc2.png)
+![Screenshot 3](docs/screenshots/sc3.png)
