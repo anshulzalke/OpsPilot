@@ -1,0 +1,21 @@
+# Logs & OS
+.DS_Store
+*.log
+
+# Maven / Java
+backend/target/
+backend/.mvn/
+*.class
+*.jar
+*.war
+
+# Node / Vite
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Local uploads & env
+backend/uploads/
+uploads/
+.env
+.env.local
